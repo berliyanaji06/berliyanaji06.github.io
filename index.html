@@ -1,53 +1,138 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Ahmad Nizar Berliyan Aji | Mahasiswa Sistem Informasi</title>
-  <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Berliyanaji | Mahasiswa Sistem Informasi</title>
+<meta name="description" content="Portofolio mahasiswa Sistem Informasi: pengembangan web, basis data, dan analisis data.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <header>
-    <h1>Halo, saya Ahmad Nizar Berliyan Aji</h1>
-    <p>Mahasiswa Sistem Informasi yang tertarik pada pengembangan web, UI/UX Design, dan Explore AI.</p>
-    <a href="#proyek">Lihat Proyek</a>
-  </header>
+<nav class="nav">
+  <a href="#home" class="logo">berliyanaji<span>.</span></a>
+  <button class="menu-btn" id="menuBtn" aria-label="Menu">&#9776;</button>
+  <ul id="menu">
+    <li><a href="#tentang">Tentang</a></li>
+    <li><a href="#keahlian">Keahlian</a></li>
+    <li><a href="#proyek">Proyek</a></li>
+    <li><a href="#pengalaman">Pengalaman</a></li>
+    <li><a href="#kontak" class="btn-nav">Kontak</a></li>
+    <li><button id="themeBtn" aria-label="Ganti tema">&#9790;</button></li>
+  </ul>
+</nav>
 
-  <section id="tentang">
-    <h2>Tentang Saya</h2>
-    <p>
-      Saya mahasiswa Sistem Informasi dengan minat pada pengembangan aplikasi web,
-      UI/UX Design, Explore AI dan analisis proses bisnis.
-    </p>
-  </section>
+<header class="hero" id="home">
+  <div class="hero-text reveal">
+    <span class="badge">Tersedia untuk magang &amp; proyek</span>
+    <h1>Halo, saya <span class="grad">[Nama Lengkap Anda]</span></h1>
+    <p class="typing">Mahasiswa Sistem Informasi &middot; <span id="typed"></span></p>
+    <p class="lead">Saya membangun sistem yang rapi, mudah dipakai, dan berbasis data, dari analisis kebutuhan, perancangan database, sampai tampilan web.</p>
+    <div class="cta">
+      <a href="#proyek" class="btn primary">Lihat Proyek</a>
+      <a href="files/CV.pdf" class="btn ghost" download>Unduh CV</a>
+    </div>
+    <div class="socials">
+      <a href="https://github.com/berliyanaji06" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://linkedin.com/in/username" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="mailto:email@anda.com">Email</a>
+    </div>
+  </div>
+  <div class="hero-photo reveal">
+    <div class="photo-ring"><img src="images/profile.svg" alt="Foto profil" onerror="this.src='images/profile.svg'"></div>
+  </div>
+</header>
 
-  <section id="keahlian">
-    <h2>Keahlian</h2>
-    <ul>
-      <li>HTML, CSS, JavaScript, Laravel</li>
-      <li>SQL dan perancangan basis data</li>
-      <li>UML, ERD, dan analisis kebutuhan sistem</li>
-      <li>Git dan GitHub</li>
+<section class="stats reveal">
+  <div><strong>3+</strong><span>Proyek selesai</span></div>
+  <div><strong>5+</strong><span>Teknologi dikuasai</span></div>
+  <div><strong>2+</strong><span>Pengalaman organisasi</span></div>
+  <div><strong>3.xx</strong><span>IPK (ganti)</span></div>
+</section>
+
+<section id="tentang" class="section reveal">
+  <h2 class="title">Tentang Saya</h2>
+  <div class="about">
+    <p>Saya mahasiswa Sistem Informasi di <b>[Nama Kampus]</b> yang tertarik pada pengembangan aplikasi web, perancangan basis data, dan analisis proses bisnis. Saya senang menerjemahkan kebutuhan pengguna menjadi solusi digital yang nyata.</p>
+    <p>Di luar perkuliahan, saya aktif belajar lewat proyek pribadi, organisasi, dan kompetisi, dengan fokus pada kerja tim, komunikasi, dan kualitas hasil.</p>
+    <ul class="facts">
+      <li><b>Pendidikan:</b> S1 Sistem Informasi, [Kampus], [Tahun masuk]</li>
+      <li><b>Lokasi:</b> Indonesia</li>
+      <li><b>Minat:</b> Web Development, Data Analysis, System Analyst</li>
     </ul>
-  </section>
+  </div>
+</section>
 
-  <section id="proyek">
-    <h2>Proyek</h2>
+<section id="keahlian" class="section alt reveal">
+  <h2 class="title">Keahlian</h2>
+  <div class="skills">
+    <div class="skill"><div class="row"><span>HTML &amp; CSS</span><span>85%</span></div><div class="bar"><i style="--w:85%"></i></div></div>
+    <div class="skill"><div class="row"><span>JavaScript</span><span>65%</span></div><div class="bar"><i style="--w:65%"></i></div></div>
+    <div class="skill"><div class="row"><span>SQL &amp; Database</span><span>80%</span></div><div class="bar"><i style="--w:80%"></i></div></div>
+    <div class="skill"><div class="row"><span>Python (Analisis Data)</span><span>70%</span></div><div class="bar"><i style="--w:70%"></i></div></div>
+    <div class="skill"><div class="row"><span>UML, ERD &amp; Analisis Sistem</span><span>85%</span></div><div class="bar"><i style="--w:85%"></i></div></div>
+    <div class="skill"><div class="row"><span>Git &amp; GitHub</span><span>70%</span></div><div class="bar"><i style="--w:70%"></i></div></div>
+  </div>
+  <div class="chips">
+    <span>Figma</span><span>MySQL</span><span>PostgreSQL</span><span>Excel</span><span>Power BI</span><span>Laravel</span><span>Bootstrap</span><span>Pandas</span>
+  </div>
+</section>
 
-    <article>
-      <h3>Sistem Informasi DompetKu</h3>
-      <p>Aplikasi web Thrifting Sepatu "2NdKicks".</p>
-      <p><strong>Teknologi:</strong> HTML, CSS, PHP, MySQL</p>
-      <a href="https://github.com/username/nama-repo">Lihat di GitHub</a>
+<section id="proyek" class="section reveal">
+  <h2 class="title">Proyek Pilihan</h2>
+  <div class="cards">
+    <article class="card">
+      <img src="images/project-1.svg" alt="Sistem Informasi Perpustakaan">
+      <div class="card-body">
+        <h3>Sistem Informasi Perpustakaan</h3>
+        <p>Aplikasi web untuk pencarian buku, peminjaman, pengembalian, dan laporan denda otomatis.</p>
+        <div class="tags"><span>PHP</span><span>MySQL</span><span>Bootstrap</span></div>
+        <a href="https://github.com/berliyanaji06" target="_blank" rel="noopener">Lihat di GitHub &rarr;</a>
+      </div>
     </article>
-  </section>
+    <article class="card">
+      <img src="images/project-2.svg" alt="Dashboard Analisis Penjualan">
+      <div class="card-body">
+        <h3>Dashboard Analisis Penjualan</h3>
+        <p>Visualisasi tren penjualan dan produk terlaris untuk membantu pengambilan keputusan.</p>
+        <div class="tags"><span>Python</span><span>Pandas</span><span>Matplotlib</span></div>
+        <a href="https://github.com/berliyanaji06" target="_blank" rel="noopener">Lihat di GitHub &rarr;</a>
+      </div>
+    </article>
+    <article class="card">
+      <img src="images/project-3.svg" alt="Aplikasi Kasir dan Inventaris">
+      <div class="card-body">
+        <h3>Aplikasi Kasir &amp; Inventaris UMKM</h3>
+        <p>Perancangan sistem lengkap: use case, ERD, activity diagram, dan prototipe UI di Figma.</p>
+        <div class="tags"><span>UML</span><span>ERD</span><span>Figma</span></div>
+        <a href="https://github.com/berliyanaji06" target="_blank" rel="noopener">Lihat detail &rarr;</a>
+      </div>
+    </article>
+  </div>
+</section>
 
-  <section id="kontak">
-    <h2>Kontak</h2>
-    <p>Email: berliyanaji2006@email.com</p>
-    <p>GitHub: github.com/berliyanaji06</p>
-  </section>
+<section id="pengalaman" class="section alt reveal">
+  <h2 class="title">Pengalaman &amp; Pendidikan</h2>
+  <div class="timeline">
+    <div class="item"><span class="date">2024 - Sekarang</span><h3>Mahasiswa S1 Sistem Informasi</h3><p>[Nama Kampus]. Fokus pada basis data, analisis sistem, dan pengembangan web.</p></div>
+    <div class="item"><span class="date">2025</span><h3>Asisten Praktikum / Anggota Organisasi</h3><p>Membantu mahasiswa memahami materi dan mengelola kegiatan organisasi. (Ganti dengan pengalaman Anda)</p></div>
+    <div class="item"><span class="date">2025</span><h3>Proyek Kelompok Perkuliahan</h3><p>Bertanggung jawab pada analisis kebutuhan dan perancangan database.</p></div>
+  </div>
+</section>
 
+<section id="kontak" class="section reveal">
+  <h2 class="title">Mari Terhubung</h2>
+  <div class="contact">
+    <p>Tertarik berkolaborasi, magang, atau sekadar berdiskusi? Silakan hubungi saya.</p>
+    <a href="mailto:email@anda.com" class="btn primary">Kirim Email</a>
+    <a href="https://linkedin.com/in/username" class="btn ghost" target="_blank" rel="noopener">LinkedIn</a>
+  </div>
+</section>
+
+<footer>&copy; <span id="year"></span> [Nama Lengkap Anda]. Dibuat dengan HTML, CSS &amp; JavaScript.</footer>
+
+<script src="script.js"></script>
 </body>
 </html>
